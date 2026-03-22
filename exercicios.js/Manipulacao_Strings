@@ -1,0 +1,4 @@
+const frase = "Hoje é um ótimo dia para programar";
+
+console.log("Comprimento:", frase.length);
+console.log("Maiúscula:", frase.toUpperCase());
